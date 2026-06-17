@@ -1,1 +1,1 @@
-# promises-resolve-reject-then-cath
+# promises-resolve-reject-then-catch
